@@ -37,5 +37,5 @@ npm run cy:cov          # E2E (Cypress) con cobertura. Reporte en coverage-e2e/
 ```
 
 La cobertura E2E se mide instrumentando el código con `vite-plugin-istanbul`
-(solo cuando `VITE_COVERAGE=true`) y recolectándola con `@cypress/code-coverage`.
+(solo cuando `VITE_COVERAGE=true`) y recolectándola con `@cypress/code-coverage`..
 
